@@ -1,0 +1,661 @@
+[2025-10-27 02:03:38] Array
+(
+    [cart_before_validation] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 28
+                    [name] => Biscuit
+                    [selling_price] => 500.00
+                    [quantity] => 10
+                    [qty] => 5
+                )
+
+        )
+
+)
+
+[2025-10-27 02:03:38] Array
+(
+    [checkout_success] => Array
+        (
+            [sale_id] => 217
+            [transaction_id] => TXN-20251027-0217
+            [total_before_discount] => 2500
+            [discount] => 0
+            [final_total] => 2500
+            [cart] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 28
+                            [name] => Biscuit
+                            [selling_price] => 500.00
+                            [quantity] => 10
+                            [qty] => 5
+                        )
+
+                )
+
+        )
+
+)
+
+[2025-10-27 02:15:52] Array
+(
+    [cart_before_validation] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 28
+                    [name] => Biscuit
+                    [selling_price] => 500.00
+                    [quantity] => 5
+                    [qty] => 1
+                )
+
+        )
+
+)
+
+[2025-10-27 02:15:52] Array
+(
+    [sale_item_insert] => Array
+        (
+            [sale_id] => 218
+            [product_id] => 28
+            [qty] => 1
+            [selling_price] => 500
+        )
+
+)
+
+[2025-10-27 02:15:52] Array
+(
+    [checkout_success] => Array
+        (
+            [sale_id] => 218
+            [transaction_id] => TXN-20251027-0218
+            [total_before_discount] => 500
+            [discount] => 0
+            [final_total] => 500
+            [cart] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 28
+                            [name] => Biscuit
+                            [selling_price] => 500.00
+                            [quantity] => 5
+                            [qty] => 1
+                        )
+
+                )
+
+        )
+
+)
+
+[2025-10-27 02:26:40] Array
+(
+    [cart_before_validation] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 28
+                    [name] => Biscuit
+                    [selling_price] => 500.00
+                    [quantity] => 4
+                    [qty] => 1
+                )
+
+        )
+
+)
+
+[2025-10-27 02:26:40] Array
+(
+    [sale_item_insert] => Array
+        (
+            [sale_id] => 219
+            [product_id] => 28
+            [qty] => 1
+            [selling_price] => 500
+        )
+
+)
+
+[2025-10-27 02:26:40] Array
+(
+    [checkout_success] => Array
+        (
+            [sale_id] => 219
+            [transaction_id] => TXN-20251027-0219
+            [total_before_discount] => 500
+            [discount] => 0
+            [final_total] => 500
+            [cart] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 28
+                            [name] => Biscuit
+                            [selling_price] => 500.00
+                            [quantity] => 4
+                            [qty] => 1
+                        )
+
+                )
+
+        )
+
+)
+
+[2025-10-27 02:32:13] Array
+(
+    [cart_before_validation] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 28
+                    [name] => Biscuit
+                    [selling_price] => 500.00
+                    [quantity] => 3
+                    [qty] => 1
+                )
+
+        )
+
+)
+
+[2025-10-27 02:32:14] Array
+(
+    [sale_item_insert] => Array
+        (
+            [sale_id] => 220
+            [product_id] => 28
+            [qty] => 1
+            [selling_price] => 500
+        )
+
+)
+
+[2025-10-27 02:32:14] Array
+(
+    [checkout_success] => Array
+        (
+            [sale_id] => 220
+            [transaction_id] => TXN-20251027-0220
+            [total_before_discount] => 500
+            [discount] => 0
+            [final_total] => 500
+            [cart] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 28
+                            [name] => Biscuit
+                            [selling_price] => 500.00
+                            [quantity] => 3
+                            [qty] => 1
+                        )
+
+                )
+
+        )
+
+)
+
+[2025-10-27 02:56:43] Array
+(
+    [cart_before_validation] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 28
+                    [name] => Biscuit
+                    [selling_price] => 500.00
+                    [quantity] => 2
+                    [qty] => 1
+                )
+
+        )
+
+)
+
+[2025-10-27 02:56:43] Array
+(
+    [sale_item_insert] => Array
+        (
+            [sale_id] => 221
+            [product_id] => 28
+            [qty] => 1
+            [selling_price] => 500
+        )
+
+)
+
+[2025-10-27 02:56:43] Array
+(
+    [checkout_success] => Array
+        (
+            [sale_id] => 221
+            [transaction_id] => TXN-20251027-0221
+            [total_before_discount] => 500
+            [discount] => 0
+            [final_total] => 500
+            [cart] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 28
+                            [name] => Biscuit
+                            [selling_price] => 500.00
+                            [quantity] => 2
+                            [qty] => 1
+                        )
+
+                )
+
+        )
+
+)
+
+[2025-10-27 03:04:34] Array
+(
+    [cart_before_validation] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 28
+                    [name] => Biscuit
+                    [selling_price] => 500.00
+                    [quantity] => 1
+                    [qty] => 1
+                )
+
+        )
+
+)
+
+[2025-10-27 03:04:34] Array
+(
+    [sale_item_insert] => Array
+        (
+            [sale_id] => 222
+            [product_id] => 28
+            [quantity] => 1
+            [selling_price] => 500
+        )
+
+)
+
+[2025-10-27 03:04:34] Array
+(
+    [checkout_success] => Array
+        (
+            [sale_id] => 222
+            [transaction_id] => TXN-20251027-0222
+            [total_before_discount] => 500
+            [discount] => 0
+            [final_total] => 500
+            [cart] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 28
+                            [name] => Biscuit
+                            [selling_price] => 500.00
+                            [quantity] => 1
+                            [qty] => 1
+                        )
+
+                )
+
+        )
+
+)
+
+[2025-10-27 03:09:36] Array
+(
+    [cart_before_validation] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 29
+                    [name] => Shola
+                    [selling_price] => 400.00
+                    [quantity] => 16
+                    [qty] => 1
+                )
+
+        )
+
+)
+
+[2025-10-27 03:09:36] Array
+(
+    [raw_sql_insert_values] => Array
+        (
+            [sale_id] => 223
+            [product_id] => 29
+            [quantity] => 1
+            [selling_price] => 400
+        )
+
+)
+
+[2025-10-27 03:09:36] Array
+(
+    [checkout_success] => Array
+        (
+            [sale_id] => 223
+            [transaction_id] => TXN-20251027-0223
+            [total_before_discount] => 400
+            [discount] => 0
+            [final_total] => 400
+            [cart] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 29
+                            [name] => Shola
+                            [selling_price] => 400.00
+                            [quantity] => 16
+                            [qty] => 1
+                        )
+
+                )
+
+        )
+
+)
+
+[2025-10-27 03:13:23] Array
+(
+    [cart_before_validation] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 29
+                    [name] => Shola
+                    [selling_price] => 400.00
+                    [quantity] => 15
+                    [qty] => 1
+                )
+
+        )
+
+)
+
+[2025-10-27 03:13:23] Array
+(
+    [raw_sql_insert] => INSERT INTO sale_items (sale_id, product_id, quantity, selling_price) 
+                   VALUES (224, 29, 1, 400)
+)
+
+[2025-10-27 03:13:23] Array
+(
+    [checkout_success] => Array
+        (
+            [sale_id] => 224
+            [transaction_id] => TXN-20251027-0224
+            [total_before_discount] => 400
+            [discount] => 0
+            [final_total] => 400
+            [cart] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 29
+                            [name] => Shola
+                            [selling_price] => 400.00
+                            [quantity] => 15
+                            [qty] => 1
+                        )
+
+                )
+
+        )
+
+)
+
+[2025-10-27 03:16:49] Array
+(
+    [cart_before_validation] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 29
+                    [name] => Shola
+                    [selling_price] => 400.00
+                    [quantity] => 14
+                    [qty] => 1
+                )
+
+        )
+
+)
+
+[2025-10-27 03:16:49] Array
+(
+    [processing_item] => Array
+        (
+            [id] => 29
+            [name] => Shola
+            [selling_price] => 400.00
+            [quantity] => 14
+            [qty] => 1
+        )
+
+    [index] => 0
+    [productId] => 29
+    [qty] => 1
+    [selling_price] => 400.00
+    [type_productId] => integer
+)
+
+[2025-10-27 03:16:49] Array
+(
+    [sale_item_insert] => Array
+        (
+            [sale_id] => 225
+            [product_id] => 29
+            [qty] => 1
+            [selling_price] => 400
+        )
+
+)
+
+[2025-10-27 03:16:49] Array
+(
+    [checkout_success] => Array
+        (
+            [sale_id] => 225
+            [transaction_id] => TXN-20251027-0225
+            [total_before_discount] => 400
+            [discount] => 0
+            [final_total] => 400
+            [cart] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 29
+                            [name] => Shola
+                            [selling_price] => 400.00
+                            [quantity] => 14
+                            [qty] => 1
+                        )
+
+                )
+
+        )
+
+)
+
+[2025-10-27 03:21:11] Array
+(
+    [cart_before_validation] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 29
+                    [name] => Shola
+                    [selling_price] => 400.00
+                    [quantity] => 13
+                    [qty] => 1
+                )
+
+        )
+
+)
+
+[2025-10-27 03:21:11] Array
+(
+    [sale_item_insert_attempt] => Array
+        (
+            [sale_id] => 226
+            [product_id] => 29
+            [quantity] => 1
+            [selling_price] => 400
+            [type_productId] => integer
+        )
+
+)
+
+[2025-10-27 03:21:11] Array
+(
+    [checkout_success] => Array
+        (
+            [sale_id] => 226
+            [transaction_id] => TXN-20251027-0226
+            [total_before_discount] => 400
+            [discount] => 0
+            [final_total] => 400
+            [cart] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 29
+                            [name] => Shola
+                            [selling_price] => 400.00
+                            [quantity] => 13
+                            [qty] => 1
+                        )
+
+                )
+
+        )
+
+)
+
+[2025-10-27 03:25:17] Array
+(
+    [cart_before_validation] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 29
+                    [name] => Shola
+                    [selling_price] => 400.00
+                    [quantity] => 12
+                    [qty] => 1
+                )
+
+        )
+
+)
+
+[2025-10-27 03:25:17] Array
+(
+    [sale_item_insert] => Array
+        (
+            [sale_id] => 227
+            [product_id] => 29
+            [qty] => 1
+            [selling_price] => 400
+        )
+
+)
+
+[2025-10-27 03:25:17] Array
+(
+    [checkout_success] => Array
+        (
+            [sale_id] => 227
+            [transaction_id] => TXN-20251027-0227
+            [total_before_discount] => 400
+            [discount] => 0
+            [final_total] => 400
+            [cart] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 29
+                            [name] => Shola
+                            [selling_price] => 400.00
+                            [quantity] => 12
+                            [qty] => 1
+                        )
+
+                )
+
+        )
+
+)
+
+[2025-10-27 03:29:44] Array
+(
+    [cart_before_validation] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 29
+                    [name] => Shola
+                    [selling_price] => 400.00
+                    [quantity] => 11
+                    [qty] => 1
+                )
+
+        )
+
+)
+
+[2025-10-27 03:29:44] Array
+(
+    [sale_item_insert] => Array
+        (
+            [sale_id] => 228
+            [product_id] => 29
+            [quantity] => 1
+            [selling_price] => 400
+        )
+
+)
+
+[2025-10-27 03:29:44] Array
+(
+    [checkout_success] => Array
+        (
+            [sale_id] => 228
+            [transaction_id] => TXN-20251027-0228
+            [total_before_discount] => 400
+            [discount] => 0
+            [final_total] => 400
+            [cart] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 29
+                            [name] => Shola
+                            [selling_price] => 400.00
+                            [quantity] => 11
+                            [qty] => 1
+                        )
+
+                )
+
+        )
+
+)
+

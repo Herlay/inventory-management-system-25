@@ -1,0 +1,90 @@
+
+
+==== NEW CHECKOUT 2025-10-26 19:14:15 ====
+Array
+(
+    [0] => Array
+        (
+            [id] => 28
+            [name] => Biscuit
+            [selling_price] => 500.00
+            [quantity] => 19
+            [qty] => 1
+        )
+
+)
+
+
+==== NEW CHECKOUT 2025-10-26 19:54:50 ====
+Array
+(
+    [0] => Array
+        (
+            [id] => 29
+            [name] => Shola
+            [selling_price] => 400.00
+            [quantity] => 20
+            [qty] => 1
+        )
+
+)
+
+
+==== NEW CHECKOUT 2025-10-26 20:23:40 ====
+Array
+(
+    [0] => Array
+        (
+            [id] => 28
+            [name] => Biscuit
+            [selling_price] => 500.00
+            [quantity] => 18
+            [qty] => 1
+        )
+
+)
+
+
+==== NEW CHECKOUT 2025-10-26 20:25:52 ====
+Array
+(
+    [0] => Array
+        (
+            [id] => 28
+            [name] => Biscuit
+            [selling_price] => 500.00
+            [quantity] => 17
+            [qty] => 1
+        )
+
+)
+
+
+==== NEW CHECKOUT 2025-10-26 20:45:07 ====
+Array
+(
+    [0] => Array
+        (
+            [id] => 28
+            [name] => Biscuit
+            [selling_price] => 500.00
+            [quantity] => 16
+            [qty] => 1
+        )
+
+)
+
+==== NEW CHECKOUT 2025-10-26 23:34:06 ====
+Array
+(
+    [0] => Array
+        (
+            [id] => 28
+            [name] => Biscuit
+            [selling_price] => 500.00
+            [quantity] => 15
+            [qty] => 1
+        )
+
+)
+[DEBUG] Cart item: {"id":28,"name":"Biscuit","selling_price":"500.00","quantity":15,"qty":1}
